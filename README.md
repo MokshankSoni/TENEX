@@ -884,3 +884,4 @@ Sign in at `http://localhost:5173/signin` with `tenantId: acme_corp`.
 ## 🎯 Summary
 
 TENEX demonstrates a complete, production-oriented SaaS multi-tenancy architecture — combining PostgreSQL schema isolation, a dual-persistence-unit Hibernate configuration, dynamic DDL schema provisioning, stateless JWT authentication, MinIO object storage with presigned URLs, a two-layer RBAC system (Spring Security + service-level assignment checks), and a React frontend with role-based routing and centralized tenant-aware API communication — all within a single cohesive full-stack application.
+
